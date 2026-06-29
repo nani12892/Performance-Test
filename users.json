@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1781078002576,
+    "username": "loadtest1",
+    "email": "load1@example.com",
+    "password": "Password123!",
+    "createdAt": "2026-06-10T07:53:22.576Z"
+  },
+  {
+    "id": 1781078266534,
+    "username": "loadtest2",
+    "email": "load2@example.com",
+    "password": "Password123!",
+    "createdAt": "2026-06-10T07:57:46.534Z"
+  },
+  {
+    "id": 1781576349980,
+    "username": "aaa",
+    "email": "aaa@gmail.com",
+    "password": "aaaaaaaa1&",
+    "createdAt": "2026-06-16T02:19:09.980Z"
+  },
+  {
+    "id": 1781578114751,
+    "username": "test",
+    "email": "test@gmail.com",
+    "password": "testing123!",
+    "createdAt": "2026-06-16T02:48:34.751Z"
+  }
+]
